@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rao Ganga Ram Public School | Excellence in Education Since 1985</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+
+<body>
+
+    <!-- ─── ANNOUNCEMENT BAR ─── -->
+    <div class="announcement-bar" id="announcementBar">
+        📣 <span>Admissions Open for 2025–26 | Class Nursery to XII</span>
+        <a href="#" onclick="showPage('admissions'); return false;">Apply Now →</a>
+        <button class="close-bar"
+            onclick="document.getElementById('announcementBar').style.display='none'; document.getElementById('navbar').classList.add('bar-hidden');">✕</button>
+    </div>
+
+    <!-- ─── NAVBAR ─── -->
+    <nav id="navbar">
+        <div class="nav-logo">
+            <img src="RGRPs logo.png" alt="RGRPS Logo">
+            <div class="nav-logo-text">
+                <span class="school-name">Rao Ganga Ram Public School</span>
+                <span class="school-tag">Excellence · Integrity · Growth</span>
+            </div>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#" class="active" onclick="showPage('home'); return false;">Home</a>
+            <a href="#" onclick="showPage('about'); return false;">About</a>
+            <a href="#" onclick="showPage('academics'); return false;">Academics</a>
+            <a href="#" onclick="showPage('gallery'); return false;">Gallery</a>
+            <a href="#" onclick="showPage('contact'); return false;">Contact</a>
+            <a href="#" class="nav-cta" onclick="showPage('admissions'); return false;">Apply Now</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+
+    <!-- PAGE: HOME -->
+    <div id="page-home" class="page-section active">
+
+        <!-- HERO -->
+        <section id="hero">
+            <div class="hero-bg-pattern"></div>
+            <div class="hero-grid-lines"></div>
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="hero-badge">Est. 2006 · Affiliated to CBSE · Delhi</div>
+                    <h1 class="hero-title">
+                        Where Young Minds<br>
+                        Discover Their <span class="accent">True Potential</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        At RGRPS, education goes beyond textbooks. We shape confident, compassionate, and academically
+                        excellent individuals ready for a dynamic world.
+                    </p>
+                    <div class="hero-btns">
+                        <button class="btn-primary" onclick="showPage('admissions')">
+                            Enroll for 2025–26 →
+                        </button>
+                        <button class="btn-outline" onclick="showPage('about')">
+                            Explore the School
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div>
+                            <div class="hero-stat-num" data-target="2400">0</div>
+                            <div class="hero-stat-label">Students</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num" data-target="120">0</div>
+                            <div class="hero-stat-label">Educators</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num" data-target="10">0</div>
+                            <div class="hero-stat-label">Years of Excellence</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num">98<span style="font-size:1.4rem">%</span></div>
+                            <div class="hero-stat-label">Board Pass Rate</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card-main">
+                        <div class="hero-card-img"><img src="RGRPS.png" alt=""></div>
+                        <div class="hero-card-info">
+                            <div class="hero-card-tag">School Highlight</div>
+                            <div class="hero-card-title">Smart Classrooms & Modern Infrastructure</div>
+                            <div class="hero-card-desc">Fully equipped science labs, a digital library, and
+                                activity-based learning spaces designed for 21st-century education.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY RGRPS -->
+        <section id="why">
+            <div class="section-wrap">
+                <div class="section-header-flex">
+                    <div>
+                        <div class="section-label reveal">Why Choose RGRPS</div>
+                        <h2 class="section-title reveal reveal-delay-1">More Than a School —<br>A Community of Learners
+                        </h2>
+                        <p class="section-desc reveal reveal-delay-2">For nearly four decades, we've built an
+                            environment where academic rigour meets personal care, producing students who lead,
+                            innovate, and inspire.</p>
+                    </div>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-icon">🎓</div>
+                        <h3>Expert Faculty</h3>
+                        <p>120+ highly qualified and trained educators with an average of 12 years of teaching
+                            experience, many holding M.Ed and PhD degrees.</p>
+                    </div>
+                    <div class="why-card reveal reveal-delay-1">
+                        <div class="why-icon">🔬</div>
+                        <h3>Science & Innovation Labs</h3>
+                        <p>State-of-the-art Physics, Chemistry, Biology and Computer Science labs with hands-on
+                            experimental learning programmes.</p>
+                    </div>
+                    <div class="why-card reveal reveal-delay-2">
+                        <div class="why-icon">🏅</div>
+                        <h3>All-Round Excellence</h3>
+                        <p>Championship-level sports teams, an award-winning cultural programme, and NSS activities
+                            alongside rigorous academic preparation.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-icon">🧠</div>
+                        <h3>Personalised Learning</h3>
+                        <p>Small batch sizes and individual progress tracking ensure every child gets the guidance they
+                            deserve — not just the class average.</p>
+                    </div>
+                    <div class="why-card reveal reveal-delay-2">
+                        <div class="why-icon">🤝</div>
+                        <h3>Parent Partnerships</h3>
+                        <p>Regular parent-teacher meets, a real-time progress app, and an active Parent Advisory
+                            Committee keep families involved in student growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS TICKER -->
+        <section id="achievements">
+            <div class="achievements-label">Our Milestones</div>
+            <h2 class="achievements-title">Numbers That Tell Our Story</h2>
+            <div class="counters-grid">
+                <div class="counter-item">
+                    <div class="counter-num" data-target="2400">0</div>
+                    <div class="counter-label">Students Enrolled</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-num" data-target="98">0</div>
+                    <div class="counter-label">% Board Pass Rate</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-num" data-target="10">0</div>
+                    <div class="counter-label">Years of Excellence</div>
+                </div>
+            </div>
+            <div class="ticker-wrap">
+                <div class="ticker" id="ticker">
+                    <div class="ticker-item"><span class="trophy">🏆</span> National Science Olympiad — Gold Medal 2024</div>
+                    <div class="ticker-item"><span class="trophy">🥇</span> District Athletics Championship — First Place</div>
+                    <div class="ticker-item"><span class="trophy">🎖️</span> Best School Award — Delhi Education Board 2023</div>
+                    <div class="ticker-item"><span class="trophy">📖</span> 12 Students in Top 500 — CBSE Class XII</div>
+                    <div class="ticker-item"><span class="trophy">🎭</span> Inter-School Drama — State Champions</div>
+                    <div class="ticker-item"><span class="trophy">💻</span> Smart School Certification — Government of Delhi</div>
+                    <div class="ticker-item"><span class="trophy">🌱</span> Green Campus Initiative Award 2024</div>
+                    <div class="ticker-item"><span class="trophy">🏆</span> National Science Olympiad — Gold Medal 2024</div>
+                    <div class="ticker-item"><span class="trophy">🥇</span> District Athletics Championship — First Place</div>
+                    <div class="ticker-item"><span class="trophy">🎖️</span> Best School Award — Delhi Education Board 2023</div>
+                    <div class="ticker-item"><span class="trophy">📖</span> 12 Students in Top 500 — CBSE Class XII</div>
+                    <div class="ticker-item"><span class="trophy">🎭</span> Inter-School Drama — State Champions</div>
+                    <div class="ticker-item"><span class="trophy">💻</span> Smart School Certification — Government of Delhi</div>
+                    <div class="ticker-item"><span class="trophy">🌱</span> Green Campus Initiative Award 2024</div>
+                </div>
+            </div>
+        </section>
+
+
+        <!--  UPCOMING EVENTS  (NEW SECTION)-->
+        <section id="events">
+            <div class="section-wrap">
+                <div class="section-header-flex">
+                    <div>
+                        <div class="section-label reveal">School Calendar</div>
+                        <h2 class="section-title reveal reveal-delay-1">Upcoming Events</h2>
+                        <p class="section-desc reveal reveal-delay-2">
+                            Stay up to date with everything happening at RGRPS — from exams and competitions
+                            to cultural fests and sports days.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="events-filter-bar reveal">
+                    <button class="ev-filter-btn active" onclick="filterEvents('all', this)">All Events</button>
+                    <button class="ev-filter-btn" onclick="filterEvents('exam', this)">📝 Exams</button>
+                    <button class="ev-filter-btn" onclick="filterEvents('academic', this)">🎓 Academic</button>
+                    <button class="ev-filter-btn" onclick="filterEvents('sports', this)">🏅 Sports</button>
+                    <button class="ev-filter-btn" onclick="filterEvents('cultural', this)">🎭 Cultural</button>
+                    <button class="ev-filter-btn" onclick="filterEvents('holiday', this)">🌴 Holiday</button>
+                </div>
+
+                <!-- Events Grid -->
+                <div class="events-grid" id="eventsGrid">
+
+                    <!-- ── EVENT 1 ── Unit Test (next upcoming, will get .next-event via JS) -->
+                    <div class="event-card reveal" data-category="exam" data-date="2026-04-14">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">04</div>
+                                <div class="event-date-month">May</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-exam">Exam</span>
+                                <div class="event-title">Unit Test – I (Term 1)</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                First unit test of the academic year covering all subjects for Classes III–XII.
+                                Detailed timetable shared via the school app. Students are advised to begin revision early.
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units" id="countdown-1">
+                                    <div class="countdown-unit">
+                                        <div class="countdown-num" id="cd1-days">--</div>
+                                        <div class="countdown-unit-label">Days</div>
+                                    </div>
+                                    <div class="countdown-unit">
+                                        <div class="countdown-num" id="cd1-hrs">--</div>
+                                        <div class="countdown-unit-label">Hrs</div>
+                                    </div>
+                                    <div class="countdown-unit">
+                                        <div class="countdown-num" id="cd1-min">--</div>
+                                        <div class="countdown-unit-label">Min</div>
+                                    </div>
+                                    <div class="countdown-unit">
+                                        <div class="countdown-num" id="cd1-sec">--</div>
+                                        <div class="countdown-unit-label">Sec</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕘 Begins 8:00 AM &nbsp;·&nbsp; School Campus</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 2 ── Earth Day -->
+                    <div class="event-card reveal reveal-delay-1" data-category="cultural" data-date="2026-04-22">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">22</div>
+                                <div class="event-date-month">Apr</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-cultural">Cultural</span>
+                                <div class="event-title">Earth Day Celebration 🌍</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                Poster-making, tree-planting drive, and a nukkad natak on environmental awareness
+                                organised by our Eco Club. All classes participate with their own themed activities.
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd2-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd2-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd2-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd2-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕙 10:00 AM &nbsp;·&nbsp; School Grounds</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 3 ── Debate Competition -->
+                    <div class="event-card reveal reveal-delay-2" data-category="academic" data-date="2026-04-26">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">26</div>
+                                <div class="event-date-month">Apr</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-academic">Academic</span>
+                                <div class="event-title">Inter-House Debate Competition</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                Annual intra-school debate for Classes IX–XII. This year's motion:
+                                <em>"Artificial Intelligence will do more harm than good."</em>
+                                Top performers represent RGRPS at the District MUN in May.
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd3-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd3-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd3-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd3-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕑 2:00 PM &nbsp;·&nbsp; School Auditorium</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 4 ── Sports Day -->
+                    <div class="event-card reveal" data-category="sports" data-date="2026-05-03">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">03</div>
+                                <div class="event-date-month">May</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-sports">Sports</span>
+                                <div class="event-title">Annual Sports Day 2026 🏆</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                A full day of athletics, team sports, and house competitions. Events include 100m sprint,
+                                long jump, relay races, kabaddi, and football. Parents are warmly invited to cheer on!
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd4-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd4-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd4-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd4-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕗 7:30 AM &nbsp;·&nbsp; School Grounds</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 5 ── Science Exhibition -->
+                    <div class="event-card reveal reveal-delay-1" data-category="academic" data-date="2026-05-10">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">10</div>
+                                <div class="event-date-month">May</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-academic">Academic</span>
+                                <div class="event-title">InnovateFest – Science Exhibition</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                Students from Classes VI–XII showcase working models, experiments, and research projects.
+                                Chief guest from IIT Delhi will judge entries. Top 3 projects win the RGRPS Innovation Award.
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd5-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd5-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd5-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd5-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕙 9:30 AM &nbsp;·&nbsp; Main Hall</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 6 ── Parent-Teacher Meet -->
+                    <div class="event-card reveal reveal-delay-2" data-category="academic" data-date="2026-05-17">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">17</div>
+                                <div class="event-date-month">May</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-academic">Academic</span>
+                                <div class="event-title">Parent–Teacher Meeting (PTM)</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                Quarterly PTM for all classes. Parents can meet subject teachers, collect Unit Test
+                                report cards, and discuss their child's academic progress and co-curricular development.
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd6-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd6-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd6-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd6-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕙 9:00 AM – 1:00 PM &nbsp;·&nbsp; Respective Classrooms</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 7 ── Tarang Cultural Fest -->
+                    <div class="event-card reveal" data-category="cultural" data-date="2026-05-24">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge">
+                                <div class="event-date-day">24</div>
+                                <div class="event-date-month">May</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-cultural">Cultural</span>
+                                <div class="event-title">Tarang – Annual Cultural Fest 🎭</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                RGRPS's flagship cultural extravaganza featuring classical and folk dance, dramatics,
+                                singing, fashion show, and stand-up. Guest performers from Delhi's finest art schools.
+                                All are welcome — free entry for RGRPS families.
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd7-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd7-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd7-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd7-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">🕔 4:00 PM &nbsp;·&nbsp; School Auditorium</span>
+                        </div>
+                    </div>
+
+                    <!-- ── EVENT 8 ── Summer Vacation -->
+                    <div class="event-card reveal reveal-delay-1" data-category="holiday" data-date="2026-05-29">
+                        <div class="next-ribbon">⭐ Up Next</div>
+                        <div class="event-card-header">
+                            <div class="event-date-badge" style="background:#b80000;">
+                                <div class="event-date-day">29</div>
+                                <div class="event-date-month">May</div>
+                            </div>
+                            <div class="event-meta">
+                                <span class="event-cat-pill cat-holiday">Holiday</span>
+                                <div class="event-title">Summer Vacation Begins 🌴</div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-desc">
+                                School closes for summer holidays from 29 May 2026. Classes resume on 1 July 2026.
+                                Holiday homework will be shared via the school app. Stay safe and enjoy your break!
+                            </p>
+                            <div class="event-countdown">
+                                <div class="countdown-label">⏳ Countdown</div>
+                                <div class="countdown-units">
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd8-days">--</div><div class="countdown-unit-label">Days</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd8-hrs">--</div><div class="countdown-unit-label">Hrs</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd8-min">--</div><div class="countdown-unit-label">Min</div></div>
+                                    <div class="countdown-unit"><div class="countdown-num" id="cd8-sec">--</div><div class="countdown-unit-label">Sec</div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <span class="event-time-info">📅 Resumes: 1 July 2026</span>
+                        </div>
+                    </div>
+
+                    <!-- No events fallback -->
+                    <div class="no-events-msg" id="noEventsMsg">
+                        No events found in this category. Check back soon!
+                    </div>
+
+                </div><!-- /events-grid -->
+            </div>
+        </section>
+        <!--  END UPCOMING EVENTS -->
+
+        <!-- FACULTY -->
+        <section id="faculty">
+            <div class="section-wrap">
+                <div class="section-header-flex">
+                    <div>
+                        <div class="section-label reveal">Our Educators</div>
+                        <h2 class="section-title reveal reveal-delay-1">Led by Passionate<br>Expert Teachers</h2>
+                    </div>
+                    <button class="btn-outline" style="color:var(--navy);border-color:var(--gray-200);"
+                        onclick="showPage('about')">View All Faculty →</button>
+                </div>
+                <!-- BUG FIX: faculty cards were incorrectly nested inside each other.
+                     Each .faculty-card is now a direct sibling inside .faculty-grid. -->
+                <div class="faculty-grid">
+
+                    <div class="faculty-card reveal">
+                        <div class="faculty-avatar" style="background:#f0f4ff">N.</div>
+                        <div class="faculty-info">
+                            <div class="faculty-name">Mrs. Nikki Yadav</div>
+                            <div class="faculty-subject">Principal</div>
+                            <div class="faculty-exp">10 years · PhD Education, M.Ed</div>
+                            <div class="faculty-qual"><span class="qual-tag">CBSE Master Trainer</span></div>
+                        </div>
+                    </div>
+
+                    <div class="faculty-card reveal reveal-delay-1">
+                        <div class="faculty-avatar" style="background:#f0fff4">S.</div>
+                        <div class="faculty-info">
+                            <div class="faculty-name">Mr. M.N. Shukla</div>
+                            <div class="faculty-subject">Physics</div>
+                            <div class="faculty-exp">10+ years · M.Sc Physics, B.Ed</div>
+                            <div class="faculty-qual"><span class="qual-tag">CBSE Evaluator</span></div>
+                        </div>
+                    </div>
+
+                    <div class="faculty-card reveal reveal-delay-2">
+                        <div class="faculty-avatar" style="background:#fff8f0">V.</div>
+                        <div class="faculty-info">
+                            <div class="faculty-name">Mrs. Vijay Pal Yadav</div>
+                            <div class="faculty-subject">English</div>
+                            <div class="faculty-exp">30+ years · MCA, B.Ed</div>
+                            <div class="faculty-qual"><span class="qual-tag">Chief Executive</span></div>
+                        </div>
+                    </div>
+
+                    <div class="faculty-card reveal reveal-delay-3">
+                        <div class="faculty-avatar" style="background:#f5f0ff">M.</div>
+                        <div class="faculty-info">
+                            <div class="faculty-name">Mr. Mahesh Kumar</div>
+                            <div class="faculty-subject">Sports & Co-curricular</div>
+                            <div class="faculty-exp">15 years · M.F.A</div>
+                            <div class="faculty-qual"><span class="qual-tag">Phy. Ed. Mentor</span></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section id="testimonials">
+            <div class="section-wrap">
+                <div class="section-header-flex">
+                    <div>
+                        <div class="section-label reveal">Testimonials</div>
+                        <h2 class="section-title reveal reveal-delay-1">What Our Families Say</h2>
+                    </div>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <div class="testimonial-slide">
+                            <div class="testimonials-inner">
+                                <div class="testimonial-card reveal">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="testimonial-text">"My daughter joined RGRPS in Class 6 and the
+                                        transformation has been remarkable. She's not just scoring well — she's curious,
+                                        confident, and genuinely loves learning."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">M</div>
+                                        <div>
+                                            <div class="author-name">Mrs. Meena Arora</div>
+                                            <div class="author-role">Parent of Class IX student</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-card reveal reveal-delay-1">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="testimonial-text">"The teachers at RGRPS know every child personally. When
+                                        my son struggled in Maths, his teacher spent extra time without us even asking.
+                                        That kind of dedication is rare."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">S</div>
+                                        <div>
+                                            <div class="author-name">Mr. Suresh Malhotra</div>
+                                            <div class="author-role">Parent of Class VII student</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-card reveal reveal-delay-2">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="testimonial-text">"I graduated from RGRPS in 2019 and am now studying
+                                        Engineering at IIT. The foundation built here — not just academic but in values
+                                        and discipline — has been everything."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">A</div>
+                                        <div>
+                                            <div class="author-name">Arjun Kapoor</div>
+                                            <div class="author-role">Alumnus, IIT Delhi 2023</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-slide">
+                            <div class="testimonials-inner">
+                                <div class="testimonial-card">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="testimonial-text">"The CBSE results this year were exceptional. Three of
+                                        our students scored above 98% — two of them are now in top Delhi University
+                                        colleges. RGRPS prepares students for real-world success."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">K</div>
+                                        <div>
+                                            <div class="author-name">Mrs. Kavita Singh</div>
+                                            <div class="author-role">Parent of 2024 batch</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-card">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="testimonial-text">"Beyond academics, my child has won two state-level
+                                        chess championships and leads the school's eco-club. RGRPS truly supports every
+                                        interest."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">D</div>
+                                        <div>
+                                            <div class="author-name">Mr. Dhruv Mehta</div>
+                                            <div class="author-role">Parent of Class XI student</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-card">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="testimonial-text">"The school communicates with us constantly through
+                                        their app — attendance, marks, upcoming events. As working parents, this
+                                        transparency gives us peace of mind."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">P</div>
+                                        <div>
+                                            <div class="author-name">Ms. Pooja Rathi</div>
+                                            <div class="author-role">Parent of Class V student</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn" onclick="moveSlider(-1)">←</button>
+                    <div class="slider-dots">
+                        <div class="dot active" onclick="goToSlide(0)"></div>
+                        <div class="dot" onclick="goToSlide(1)"></div>
+                    </div>
+                    <button class="slider-btn" onclick="moveSlider(1)">→</button>
+                </div>
+            </div>
+        </section>
+
+    </div><!-- END PAGE HOME -->
+
+    <!-- PAGE: ABOUT -->
+    <div id="page-about" class="page-section">
+        <div style="height:116px;background:var(--navy)"></div>
+        <section id="about-section">
+            <div class="section-wrap">
+                <div class="about-grid">
+                    <div class="about-visual reveal">
+                        <div class="about-img-main"><img src="RGRPS.png" alt=""></div>
+                        <div class="about-img-float">
+                            <div class="about-year">2006</div>
+                            <div class="about-year-label">Established</div>
+                        </div>
+                    </div>
+                    <div class="about-content reveal reveal-delay-1">
+                        <div class="section-label">Our Story</div>
+                        <h2 class="section-title" style="margin-bottom:16px">A Legacy of <br>Academic Distinction</h2>
+                        <p>Founded in 1985 by the late Rao Ganga Ram Trust, RGRPS began with a single vision: to provide
+                            world-class education to every child, regardless of background. What started as a small
+                            school in Delhi has grown into one of the most respected CBSE institutions in the region.
+                        </p>
+                        <p>Today, we serve over 2,400 students from Nursery to Class XII. Our alumni hold positions in
+                            top universities, multinational companies, government services, and the arts — carrying the
+                            values of integrity, curiosity, and service that RGRPS instills in every student.</p>
+                        <div class="values-list">
+                            <div class="value-item">Academic Excellence</div>
+                            <div class="value-item">Character Building</div>
+                            <div class="value-item">Inclusive Community</div>
+                            <div class="value-item">Innovation & Curiosity</div>
+                            <div class="value-item">Physical Wellness</div>
+                            <div class="value-item">Environmental Responsibility</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top:80px">
+                    <div class="section-label reveal">Leadership</div>
+                    <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:36px">Our Dedicated Faculty</h2>
+
+                    <!-- BUG FIX: faculty cards in About page were incorrectly nested.
+                         All cards are now proper siblings inside .faculty-grid. -->
+                    <div class="faculty-grid">
+
+                        <div class="faculty-card reveal">
+                            <div class="faculty-avatar" style="background:#f0f4ff">N.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mrs. Nikki Yadav</div>
+                                <div class="faculty-subject">Principal</div>
+                                <div class="faculty-exp">10 years · PhD Education, M.Ed</div>
+                                <div class="faculty-qual"><span class="qual-tag">CBSE Master Trainer</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal reveal-delay-1">
+                            <div class="faculty-avatar" style="background:#f0fff4">S.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mr. M.N. Shukla</div>
+                                <div class="faculty-subject">Physics</div>
+                                <div class="faculty-exp">10+ years · M.Sc Physics, B.Ed</div>
+                                <div class="faculty-qual"><span class="qual-tag">CBSE Evaluator</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal reveal-delay-2">
+                            <div class="faculty-avatar" style="background:#fff8f0">V.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mrs. Vijay Pal Yadav</div>
+                                <div class="faculty-subject">English</div>
+                                <div class="faculty-exp">30+ years · MCA, B.Ed</div>
+                                <div class="faculty-qual"><span class="qual-tag">Chief Executive</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal reveal-delay-3">
+                            <div class="faculty-avatar" style="background:#f5f0ff">M.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mr. Mahesh Kumar</div>
+                                <div class="faculty-subject">Sports & Co-curricular</div>
+                                <div class="faculty-exp">15 years · M.F.A</div>
+                                <div class="faculty-qual"><span class="qual-tag">Phy. Ed. Mentor</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal">
+                            <div class="faculty-avatar" style="background:#f0f8ff">R.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mrs. Rekha Joshi</div>
+                                <div class="faculty-subject">Hindi & Social Science</div>
+                                <div class="faculty-exp">20 years · MA Hindi</div>
+                                <div class="faculty-qual"><span class="qual-tag">CBSE Examiner</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal reveal-delay-1">
+                            <div class="faculty-avatar" style="background:#fff0f5">Vr.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mr. Vikram Sinha</div>
+                                <div class="faculty-subject">English & Debate</div>
+                                <div class="faculty-exp">14 years · MA English</div>
+                                <div class="faculty-qual"><span class="qual-tag">MUN Advisor</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal reveal-delay-2">
+                            <div class="faculty-avatar" style="background:#f0fff8">D.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Mr. Deepak Yadav</div>
+                                <div class="faculty-subject">Physical Education</div>
+                                <div class="faculty-exp">10 years · M.P.Ed</div>
+                                <div class="faculty-qual"><span class="qual-tag">State Athlete</span></div>
+                            </div>
+                        </div>
+
+                        <div class="faculty-card reveal reveal-delay-3">
+                            <div class="faculty-avatar" style="background:#fffaf0">A.</div>
+                            <div class="faculty-info">
+                                <div class="faculty-name">Ms. Anjali Nair</div>
+                                <div class="faculty-subject">Biology & Chemistry</div>
+                                <div class="faculty-exp">8 years · M.Sc Biology</div>
+                                <div class="faculty-qual"><span class="qual-tag">Research Fellow</span></div>
+                            </div>
+                        </div>
+
+                    </div><!-- /faculty-grid -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+  
+    <!-- PAGE: ACADEMICS -->
+    <div id="page-academics" class="page-section">
+        <div style="height:116px;background:var(--navy)"></div>
+        <div class="section-wrap">
+            <div class="section-label reveal">What We Offer</div>
+            <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:8px">Academic Programmes</h2>
+            <p class="section-desc reveal reveal-delay-2" style="margin-bottom:48px">A rigorous, CBSE-aligned curriculum
+                enriched with activities, labs, and life-skills that prepare students comprehensively.</p>
+            <div class="programs-grid">
+                <div class="program-card reveal">
+                    <div class="program-header">
+                        <div class="program-level">Foundational Stage</div>
+                        <div class="program-name">Nursery – Class II</div>
+                        <div class="program-emoji">🌱</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">Language Arts</span><span
+                                class="subject-tag">Number Sense</span><span class="subject-tag">Environmental
+                                Studies</span><span class="subject-tag">Art & Craft</span><span
+                                class="subject-tag">Music</span></div>
+                        <p class="program-details">Play-based learning through the NEP 2020 foundational stage.
+                            Activity-centred classrooms with a 1:20 teacher-student ratio, phonics-first literacy, and a
+                            strong emphasis on emotional development and social skills.</p>
+                    </div>
+                </div>
+                <div class="program-card reveal reveal-delay-1">
+                    <div class="program-header">
+                        <div class="program-level">Preparatory & Middle</div>
+                        <div class="program-name">Class III – VIII</div>
+                        <div class="program-emoji">📐</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">Mathematics</span><span
+                                class="subject-tag">Science</span><span class="subject-tag">Social Science</span><span
+                                class="subject-tag">English</span><span class="subject-tag">Hindi</span><span
+                                class="subject-tag">Computer</span></div>
+                        <p class="program-details">A balanced curriculum with project-based learning, science labs, and
+                            critical thinking workshops. Students engage in Model UN, inter-house competitions, and
+                            quarterly assessments aligned with CBSE norms.</p>
+                    </div>
+                </div>
+                <div class="program-card reveal reveal-delay-2">
+                    <div class="program-header">
+                        <div class="program-level">Secondary</div>
+                        <div class="program-name">Class IX – X (CBSE)</div>
+                        <div class="program-emoji">🔬</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">Science</span><span
+                                class="subject-tag">Mathematics</span><span class="subject-tag">Social
+                                Studies</span><span class="subject-tag">Languages</span><span
+                                class="subject-tag">IT</span></div>
+                        <p class="program-details">Board exam preparation with topic-wise tests, previous year practice,
+                            and personalised doubt-clearing sessions. 98% pass rate with 60+ students scoring
+                            distinction in 2024 boards.</p>
+                    </div>
+                </div>
+                <div class="program-card reveal">
+                    <div class="program-header" style="background:#14265a">
+                        <div class="program-level">Senior Secondary</div>
+                        <div class="program-name">Class XI – XII: Science</div>
+                        <div class="program-emoji">⚗️</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">Physics</span><span
+                                class="subject-tag">Chemistry</span><span class="subject-tag">Biology</span><span
+                                class="subject-tag">Mathematics</span><span class="subject-tag">CS/IP</span></div>
+                        <p class="program-details">PCM and PCB streams with competitive exam coaching integration. Three
+                            dedicated labs, weekly mock tests, and mentoring by IIT/MBBS alumni. JEE/NEET foundation
+                            included.</p>
+                    </div>
+                </div>
+                <div class="program-card reveal reveal-delay-1">
+                    <div class="program-header" style="background:#14265a">
+                        <div class="program-level">Senior Secondary</div>
+                        <div class="program-name">Class XI – XII: Commerce</div>
+                        <div class="program-emoji">📊</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">Accountancy</span><span
+                                class="subject-tag">Business Studies</span><span
+                                class="subject-tag">Economics</span><span class="subject-tag">Mathematics</span><span
+                                class="subject-tag">Entrepreneurship</span></div>
+                        <p class="program-details">Commerce stream with a focus on financial literacy, entrepreneurial
+                            thinking, and CA Foundation preparation. Case studies, industry visits, and a live business
+                            project in Class XII.</p>
+                    </div>
+                </div>
+                <div class="program-card reveal reveal-delay-1">
+                    <div class="program-header" style="background:#14265a">
+                        <div class="program-level">Senior Secondary</div>
+                        <div class="program-name">Class XI – XII: Humanities</div>
+                        <div class="program-emoji">🌍</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">History</span><span
+                                class="subject-tag">Political Science</span><span
+                                class="subject-tag">Sociology</span><span class="subject-tag">Geography</span><span
+                                class="subject-tag">English</span></div>
+                        <p class="program-details">Humanities stream focused on critical thinking, social awareness, and
+                            real-world understanding. Includes case studies, field visits, and a live research or social
+                            impact project in Class XII.</p>
+                    </div>
+                </div>
+                <div class="program-card reveal reveal-delay-2">
+                    <div class="program-header" style="background:#1a1440">
+                        <div class="program-level">Co-Curricular</div>
+                        <div class="program-name">Beyond the Classroom</div>
+                        <div class="program-emoji">🎭</div>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-subjects"><span class="subject-tag">Sports</span><span
+                                class="subject-tag">Music</span><span class="subject-tag">Dance</span><span
+                                class="subject-tag">Debate</span><span class="subject-tag">Yoga</span><span
+                                class="subject-tag">NCC</span><span class="subject-tag">NSS</span></div>
+                        <p class="program-details">Every student participates in at least two co-curricular activities.
+                            Annual Sports Day, Cultural Fest "Tarang", Science Exhibition, and Inter-School Competitions
+                            are highlights of the school calendar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE: GALLERY -->
+    <div id="page-gallery" class="page-section">
+        <div style="height:116px;background:var(--navy)"></div>
+        <section id="gallery-section">
+            <div class="section-wrap">
+                <div class="section-label reveal">Visual Journey</div>
+                <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:24px">Life at RGRPS</h2>
+                <div class="gallery-filter">
+                    <button class="filter-btn active" onclick="filterGallery('all', this)">All</button>
+                    <button class="filter-btn" onclick="filterGallery('campus', this)">Campus</button>
+                    <button class="filter-btn" onclick="filterGallery('events', this)">Events</button>
+                    <button class="filter-btn" onclick="filterGallery('sports', this)">Sports</button>
+                    <button class="filter-btn" onclick="filterGallery('labs', this)">Labs & Learning</button>
+                </div>
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item tall" style="background:linear-gradient(135deg,#1a3160,#0f1f3d)"
+                        data-category="campus"
+                        onclick="openLightbox('Main Campus Building','Our historic main building, home to 60+ classrooms and administrative offices')">
+                        <span>🏫</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Main Building</p></div>
+                    </div>
+                    <div class="gallery-item" style="background:linear-gradient(135deg,#2d5a27,#1a3a15)"
+                        data-category="sports"
+                        onclick="openLightbox('Sports Ground','Expansive grounds for cricket, football, athletics and more')">
+                        <span>🏏</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Sports Ground</p></div>
+                    </div>
+                    <div class="gallery-item" style="background:linear-gradient(135deg,#4a1a6a,#2d0f40)"
+                        data-category="events"
+                        onclick="openLightbox('Annual Day — Tarang','Students perform at our annual cultural festival')">
+                        <span>🎭</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Annual Day</p></div>
+                    </div>
+                    <div class="gallery-item wide" style="background:linear-gradient(135deg,#1a4060,#0d2535)"
+                        data-category="labs"
+                        onclick="openLightbox('Science Laboratory','Modern, fully equipped chemistry and physics labs')">
+                        <span>🔬</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Science Labs</p></div>
+                    </div>
+                    <div class="gallery-item" style="background:linear-gradient(135deg,#603010,#3d1e08)"
+                        data-category="events"
+                        onclick="openLightbox('Republic Day Parade','Our students perform in the Republic Day ceremony')">
+                        <span>🇮🇳</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Republic Day</p></div>
+                    </div>
+                    <div class="gallery-item" style="background:linear-gradient(135deg,#1a5040,#0d3028)"
+                        data-category="campus"
+                        onclick="openLightbox('School Library','A digital and print library housing 15,000+ books')">
+                        <span>📚</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Library</p></div>
+                    </div>
+                    <div class="gallery-item tall" style="background:linear-gradient(135deg,#5a2a1a,#3d1a0f)"
+                        data-category="sports"
+                        onclick="openLightbox('Basketball Court','Indoor basketball court with professional flooring')">
+                        <span>🏀</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Basketball Court</p></div>
+                    </div>
+                    <div class="gallery-item" style="background:linear-gradient(135deg,#1a1a5a,#0f0f3d)"
+                        data-category="labs"
+                        onclick="openLightbox('Computer Lab','50-node computer lab with high-speed internet')">
+                        <span>💻</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Computer Lab</p></div>
+                    </div>
+                    <div class="gallery-item wide" style="background:linear-gradient(135deg,#3a1a60,#25104a)"
+                        data-category="events"
+                        onclick="openLightbox('Science Exhibition','Students display innovative projects at our annual Expo')">
+                        <span>🚀</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Science Exhibition</p></div>
+                    </div>
+                    <div class="gallery-item" style="background:linear-gradient(135deg,#3a5020,#253312)"
+                        data-category="campus"
+                        onclick="openLightbox('School Garden','Our award-winning green campus and eco-garden')">
+                        <span>🌿</span>
+                        <div class="gallery-overlay"><span>🔍</span><p>Eco Garden</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- PAGE: ADMISSIONS -->
+    <div id="page-admissions" class="page-section">
+        <div style="height:116px;background:var(--navy)"></div>
+        <section id="admissions-section">
+            <div class="section-wrap">
+                <div class="section-label reveal">Join RGRPS</div>
+                <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:8px">Admissions 2025–26</h2>
+                <p class="section-desc reveal reveal-delay-2" style="margin-bottom:52px">Open for Nursery to Class XII.
+                    Limited seats available. Begin your child's journey towards excellence today.</p>
+                <div class="admission-grid">
+                    <div>
+                        <div class="section-label" style="margin-bottom:20px">Admission Process</div>
+                        <div class="admission-steps">
+                            <div class="admission-step reveal">
+                                <div class="step-num done">1</div>
+                                <div class="step-content">
+                                    <h4>Fill the Enquiry Form</h4>
+                                    <p>Submit the form on this page or visit the school office. We'll call you within 24
+                                        hours to schedule a meeting.</p>
+                                </div>
+                            </div>
+                            <div class="admission-step reveal reveal-delay-1">
+                                <div class="step-num">2</div>
+                                <div class="step-content">
+                                    <h4>Campus Visit & Interaction</h4>
+                                    <p>Meet our Principal and academic counsellor. We believe every child is unique — we
+                                        assess readiness through friendly conversation, not pressure tests.</p>
+                                </div>
+                            </div>
+                            <div class="admission-step reveal reveal-delay-2">
+                                <div class="step-num">3</div>
+                                <div class="step-content">
+                                    <h4>Document Submission</h4>
+                                    <p>Submit birth certificate, previous school TC (if applicable), report card, and
+                                        passport photographs. All documents verified within 2 working days.</p>
+                                </div>
+                            </div>
+                            <div class="admission-step reveal reveal-delay-3">
+                                <div class="step-num">4</div>
+                                <div class="step-content">
+                                    <h4>Fee Payment & Confirmation</h4>
+                                    <p>Receive your welcome kit and timetable. Our counsellor will guide you through
+                                        orientation, uniform requirements, and books needed.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="margin-top:32px;padding:24px;background:var(--gold-pale);border-radius:16px;border-left:4px solid var(--gold);">
+                            <div style="font-weight:700;color:var(--navy);margin-bottom:6px">📋 Documents Required</div>
+                            <div style="font-size:13.5px;color:var(--gray-700);line-height:1.8">
+                                • Birth Certificate (original + photocopy)<br>
+                                • Aadhaar Card of child and parent<br>
+                                • Previous school TC & Report Card<br>
+                                • 4 passport-size photographs<br>
+                                • Medical fitness certificate (for Sports stream)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal reveal-delay-2">
+                        <div class="admission-form-card">
+                            <h3>Enquiry Form</h3>
+                            <p>Fill in your details and we'll get back to you within 24 hours</p>
+                            <div class="form-row">
+                                <div class="form-group"><label>Parent Name</label><input type="text" placeholder="Your full name"></div>
+                                <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91 98XXX XXXXX"></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Child's Name</label><input type="text" placeholder="Student's name"></div>
+                                <div class="form-group"><label>Class Seeking</label>
+                                    <select>
+                                        <option>Select Class</option>
+                                        <option>Nursery / LKG / UKG</option>
+                                        <option>Class I – II</option>
+                                        <option>Class III – V</option>
+                                        <option>Class VI – VIII</option>
+                                        <option>Class IX – X</option>
+                                        <option>Class XI – XII (Science)</option>
+                                        <option>Class XI – XII (Commerce)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-bottom:14px"><label>Email Address</label><input type="email" placeholder="parent@email.com"></div>
+                            <div class="form-group" style="margin-bottom:14px">
+                                <label>How did you hear about us?</label>
+                                <select>
+                                    <option>Select source</option>
+                                    <option>Word of mouth / Friend</option>
+                                    <option>Google Search</option>
+                                    <option>Social Media</option>
+                                    <option>School Flyer</option>
+                                    <option>Existing RGRPS Parent</option>
+                                </select>
+                            </div>
+                            <button class="form-submit" onclick="submitForm()">Submit Enquiry →</button>
+                            <p style="font-size:11.5px;color:rgba(255,255,255,0.4);text-align:center;margin-top:12px">📞
+                                Or call us directly: <strong style="color:rgba(255,255,255,0.7)">+91-11-XXXX-XXXX</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- PAGE: CONTACT -->
+    <div id="page-contact" class="page-section">
+        <div style="height:116px;background:var(--navy)"></div>
+        <section id="contact-section">
+            <div class="section-wrap">
+                <div class="section-label reveal">Get In Touch</div>
+                <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:48px">We're Here For You</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item reveal">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Our Location</h4>
+                                <p>Rao Ganga Ram Public School<br>Sector 14, Rohini, New Delhi – 110085</p>
+                            </div>
+                        </div>
+                        <div class="contact-item reveal reveal-delay-1">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>Main Office: +91-11-XXXX-XXXX<br>Admissions: +91-98XXX-XXXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item reveal reveal-delay-2">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@rgrps.edu.in<br>admissions@rgrps.edu.in</p>
+                            </div>
+                        </div>
+                        <div class="contact-item reveal reveal-delay-3">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-text">
+                                <h4>Office Hours</h4>
+                                <p>Monday – Friday: 8:00 AM – 4:00 PM<br>Saturday: 9:00 AM – 1:00 PM</p>
+                            </div>
+                        </div>
+                        <div style="margin-top:8px;padding:24px;background:var(--cream);border-radius:16px;border:1px solid var(--gray-200)" class="reveal">
+                            <div style="font-weight:700;color:var(--navy);margin-bottom:12px;font-size:15px">🚌 How to Reach Us</div>
+                            <div style="font-size:13.5px;color:var(--gray-700);line-height:1.9">
+                                <strong>By Metro:</strong> Rohini East / West Station (Yellow Line) – 5 min auto<br>
+                                <strong>By Bus:</strong> DTC Routes 190, 410, 502 stop at Sector 14 Market<br>
+                                <strong>By Car:</strong> Ample parking available on campus
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal reveal-delay-1">
+                        <div class="map-embed">
+                            <div class="map-placeholder">
+                                <div class="map-emoji">🗺️</div>
+                                <p style="font-weight:600;color:var(--navy);margin-bottom:6px">Interactive Map</p>
+                                <p>Sector 14, Rohini, New Delhi</p>
+                                <a href="https://maps.google.com" target="_blank"
+                                    style="display:inline-block;margin-top:14px;padding:10px 24px;background:var(--navy);color:white;border-radius:8px;font-size:13px;font-weight:600;">Open in Google Maps →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta-strip reveal">
+                    <div>
+                        <h3>Ready to Begin?</h3>
+                        <p>Admissions for 2025–26 are now open. Seats fill quickly — don't wait.</p>
+                    </div>
+                    <button class="btn-primary" onclick="showPage('admissions')">Start Application →</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="RGRPs logo.png" alt="RGRPS"
+                        style="height:40px;width:auto;border-radius:4px;background:#1a3160;padding:4px;">
+                    <div class="footer-logo-text">
+                        <span class="school-name"
+                            style="font-family:'Playfair Display',serif;font-size:13px;font-weight:700;color:white">Rao Ganga Ram Public School</span>
+                        <span class="school-tag"
+                            style="font-size:10px;color:#e8b84b;letter-spacing:1px;text-transform:uppercase">Excellence · Integrity · Growth</span>
+                    </div>
+                </div>
+                <p>Shaping futures since 2006. A CBSE-affiliated institution committed to holistic education in New Delhi.</p>
+            </div>
+            <div class="footer-section">
+                <h5>Quick Links</h5>
+                <a href="#" onclick="showPage('home');return false;">Home</a>
+                <a href="#" onclick="showPage('about');return false;">About School</a>
+                <a href="#" onclick="showPage('academics');return false;">Academics</a>
+                <a href="#" onclick="showPage('admissions');return false;">Admissions</a>
+                <a href="#" onclick="showPage('gallery');return false;">Gallery</a>
+                <a href="#" onclick="showPage('contact');return false;">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h5>Programmes</h5>
+                <a href="#" onclick="showPage('academics');return false;">Nursery – Class II</a>
+                <a href="#" onclick="showPage('academics');return false;">Class III – VIII</a>
+                <a href="#" onclick="showPage('academics');return false;">Class IX – X (CBSE)</a>
+                <a href="#" onclick="showPage('academics');return false;">Science Stream (XI–XII)</a>
+                <a href="#" onclick="showPage('academics');return false;">Commerce Stream (XI–XII)</a>
+                <a href="#" onclick="showPage('academics');return false;">Humanities Stream (XI–XII)</a>
+            </div>
+            <div class="footer-section">
+                <h5>Contact</h5>
+                <a href="#">D Block, 275, Kapas Hera, New Delhi</a>
+                <a href="#">+91-11-XXXX-XXXX</a>
+                <a href="#">info@rgrps.edu.in</a>
+                <a href="#">Mon–Fri: 8AM – 4PM</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Rao Ganga Ram Public School. All rights reserved.</p>
+            <p><span class="dev-credit">Designed with ❤️ for RGRPS</span></p>
+        </div>
+    </footer>
+
+    <!-- ─── LIGHTBOX ─── -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+        <div class="lightbox-content">
+            <div class="lightbox-header">
+                <h3 id="lightboxTitle">Image Title</h3>
+                <button class="lightbox-close" onclick="document.getElementById('lightbox').classList.remove('open')">✕</button>
+            </div>
+            <div class="lightbox-body" id="lightboxBody">🏫</div>
+            <div class="lightbox-footer" id="lightboxDesc">Description</div>
+        </div>
+    </div>
+
+    <!-- ─── SUCCESS MODAL ─── -->
+    <div class="success-modal" id="successModal">
+        <div class="success-box">
+            <div class="check">✅</div>
+            <h3>Enquiry Submitted!</h3>
+            <p>Thank you for your interest in RGRPS. Our admissions team will call you within 24 hours. We look forward
+                to welcoming your child to our family.</p>
+            <button onclick="document.getElementById('successModal').classList.remove('open')">Close</button>
+        </div>
+    </div>
+
+    <script>
+        // ─── NAVBAR SCROLL ───
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 60) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+            revealOnScroll();
+        });
+
+        // ─── PAGE NAVIGATION ───
+        let currentPage = 'home';
+        function showPage(page) {
+            document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+            document.getElementById('page-' + page).classList.add('active');
+            document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+            currentPage = page;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            setTimeout(revealOnScroll, 100);
+            document.getElementById('navLinks').classList.remove('mobile-open');
+        }
+
+        // ─── MOBILE MENU ───
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('mobile-open');
+        }
+
+        // ─── COUNTER ANIMATION ───
+        function animateCounters() {
+            document.querySelectorAll('[data-target]').forEach(el => {
+                const target = parseInt(el.getAttribute('data-target'));
+                let current = 0;
+                const increment = target / 60;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        el.textContent = target;
+                        clearInterval(timer);
+                    } else {
+                        el.textContent = Math.floor(current);
+                    }
+                }, 25);
+            });
+        }
+
+        // ─── TESTIMONIALS SLIDER ───
+        let slideIndex = 0;
+        const totalSlides = 2;
+        function moveSlider(dir) {
+            slideIndex = (slideIndex + dir + totalSlides) % totalSlides;
+            goToSlide(slideIndex);
+        }
+        function goToSlide(i) {
+            slideIndex = i;
+            document.getElementById('testimonialsTrack').style.transform = `translateX(-${i * 100}%)`;
+            document.querySelectorAll('.dot').forEach((d, idx) => d.classList.toggle('active', idx === i));
+        }
+        setInterval(() => moveSlider(1), 6000);
+
+        // ─── GALLERY FILTER ───
+        function filterGallery(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'flex';
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.9)';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                        item.style.transition = 'opacity 0.3s, transform 0.3s';
+                    }, 50);
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // ─── LIGHTBOX ───
+        const emojiMap = {
+            'Main Campus Building': '🏫', 'Sports Ground': '🏏',
+            'Annual Day — Tarang': '🎭', 'Science Laboratory': '🔬',
+            'Republic Day Parade': '🇮🇳', 'School Library': '📚',
+            'Basketball Court': '🏀', 'Computer Lab': '💻',
+            'Science Exhibition': '🚀', 'School Garden': '🌿'
+        };
+        function openLightbox(title, desc) {
+            document.getElementById('lightboxTitle').textContent = title;
+            document.getElementById('lightboxBody').textContent = emojiMap[title] || '🖼️';
+            document.getElementById('lightboxDesc').textContent = desc;
+            document.getElementById('lightbox').classList.add('open');
+        }
+        function closeLightbox(e) {
+            if (e.target === document.getElementById('lightbox'))
+                document.getElementById('lightbox').classList.remove('open');
+        }
+
+        // ─── FORM SUBMIT ───
+        function submitForm() {
+            document.getElementById('successModal').classList.add('open');
+        }
+
+        // ─── SCROLL REVEAL ───
+        function revealOnScroll() {
+            document.querySelectorAll('.reveal:not(.revealed)').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 60) el.classList.add('revealed');
+            });
+        }
+
+        // ════════════════════════════════════════════════════
+        //  UPCOMING EVENTS – LOGIC
+        // ════════════════════════════════════════════════════
+
+        // ── 1. Mark the soonest future card as "next-event" ──
+        function markNextEvent() {
+            const now = new Date();
+            const cards = Array.from(document.querySelectorAll('.event-card[data-date]'));
+            // Remove any previously set class
+            cards.forEach(c => c.classList.remove('next-event'));
+
+            // Find the earliest upcoming event
+            const upcoming = cards
+                .map(c => ({ el: c, date: new Date(c.dataset.date) }))
+                .filter(({ date }) => date >= now)
+                .sort((a, b) => a.date - b.date);
+
+            if (upcoming.length > 0) {
+                upcoming[0].el.classList.add('next-event');
+            }
+        }
+
+        // ── 2. Countdown timer – targets the "next-event" card ──
+        // Each card stores countdown target in data-date; we update ids cd1…cd8
+        const countdownTargets = [
+            { date: '2026-04-14', ids: ['cd1-days','cd1-hrs','cd1-min','cd1-sec'] },
+            { date: '2026-04-22', ids: ['cd2-days','cd2-hrs','cd2-min','cd2-sec'] },
+            { date: '2026-04-26', ids: ['cd3-days','cd3-hrs','cd3-min','cd3-sec'] },
+            { date: '2026-05-03', ids: ['cd4-days','cd4-hrs','cd4-min','cd4-sec'] },
+            { date: '2026-05-10', ids: ['cd5-days','cd5-hrs','cd5-min','cd5-sec'] },
+            { date: '2026-05-17', ids: ['cd6-days','cd6-hrs','cd6-min','cd6-sec'] },
+            { date: '2026-05-24', ids: ['cd7-days','cd7-hrs','cd7-min','cd7-sec'] },
+            { date: '2026-05-29', ids: ['cd8-days','cd8-hrs','cd8-min','cd8-sec'] }
+        ];
+
+        function updateCountdowns() {
+            const now = new Date();
+            countdownTargets.forEach(({ date, ids }) => {
+                const target = new Date(date);
+                const diff = target - now;
+                if (diff <= 0) {
+                    ids.forEach(id => {
+                        const el = document.getElementById(id);
+                        if (el) el.textContent = '00';
+                    });
+                    return;
+                }
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hrs  = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const min  = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const sec  = Math.floor((diff % (1000 * 60)) / 1000);
+                const vals = [days, hrs, min, sec];
+                ids.forEach((id, i) => {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = String(vals[i]).padStart(2, '0');
+                });
+            });
+        }
+
+        // ── 3. Category filter for events ──
+        function filterEvents(category, btn) {
+            document.querySelectorAll('.ev-filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            let visibleCount = 0;
+            document.querySelectorAll('.event-card').forEach(card => {
+                const match = category === 'all' || card.dataset.category === category;
+                if (match) {
+                    card.classList.remove('ev-hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('ev-hidden');
+                }
+            });
+
+            const msg = document.getElementById('noEventsMsg');
+            if (msg) msg.classList.toggle('visible', visibleCount === 0);
+        }
+
+        // ─── INIT ───
+        window.addEventListener('load', () => {
+            revealOnScroll();
+            animateCounters();
+            markNextEvent();
+            updateCountdowns();
+            setInterval(updateCountdowns, 1000); // live-tick every second
+        });
+
+        document.addEventListener('scroll', revealOnScroll);
+    </script>
+</body>
+</html>
